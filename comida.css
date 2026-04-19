@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body
+{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #E0E0E0; /* Gris suave para el fondo general */
+    line-height: 1.6;
+}
+header
+{
+    background-color: #0033A0; /* Azul guatemalteco, color de la bandera */
+    padding: 30px;
+    text-align: center;
+    background-image: url(quetzaltenango.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #FFFFFF; /* Texto blanco para contraste */
+}
+nav ul li a
+{
+    color: #FFFFFF; /* Blanco para links en header azul */
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+nav ul li a:hover
+{
+    color: #FFD700; /* Dorado, para un toque cultural maya */
+}
+main
+{
+    width: 70%;
+    float: left;
+    padding: 20px;
+}
+section
+{
+    background-color: #F8F8F8; /* Gris muy claro, casi blanco */
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+section h2
+{
+    color: #0033A0; /* Azul guatemalteco */
+    margin-bottom: 10px;
+}
+.comida-item
+{
+    background-color: transparent;
+    border: 3px solid #0033A0; /* Borde azul guatemalteco más grueso */
+    box-shadow: 0px 0px 15px rgba(0, 51, 160, 0.6), 0px 4px 8px rgba(0, 0, 0, 0.2); /* Sombra azul glow y normal */
+    color: #000000; /* Texto negro */
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+.comida-item section
+{
+    background-color: transparent;
+    margin-bottom: 10px;
+}
+.comida-item section h2
+{
+    color: #0033A0; /* Azul guatemalteco */
+}
+aside
+{
+    width: 25%;
+    float: right;
+    background: #F0F8FF; /* Azul muy claro, evocando el cielo de Quetzaltenango */
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    border: 3px solid #008000; /* Borde verde similar a los platillos */
+    box-shadow: 0px 0px 15px rgba(0, 128, 0, 0.4), 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+aside h2
+{
+    color: #0033A0; /* Azul guatemalteco */
+    margin-bottom: 10px;
+}
+footer
+{
+    clear: both;
+    text-align: center;
+    background-color: #0033A0; /* Azul guatemalteco */
+    color: #FFFFFF; /* Blanco */
+    padding: 15px;
+    margin-top: 100px;
+}
